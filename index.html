@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>South Sudanese Acholi of North America (SSANA)</title>
+<meta name="description" content="SSANA connects South Sudanese Acholi families and communities across the United States and Canada, preserves our heritage, and prepares the next generation to lead.">
+<meta property="og:title" content="South Sudanese Acholi of North America (SSANA)">
+<meta property="og:description" content="Connecting Acholi families. Preserving our heritage. Preparing the next generation to lead.">
+<meta property="og:image" content="https://ssanainc.org/ssana-logo.jpg">
+<meta property="og:url" content="https://ssanainc.org/">
+<link rel="icon" href="ssana-logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { --navy:#13294B; --gold:#D4A62A; --clay:#B4471F; --cream:#FBF8F3; --line:#E6DFD3; --ink:#1B2533; --muted:#4A5566; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin:0; font-family:'Source Sans 3', system-ui, sans-serif; color:var(--ink); background:var(--cream); font-size:18px; line-height:1.6; }
+  a { color:var(--navy); } a:hover { color:var(--clay); }
+  h1, h2, h3, .head { font-family: Montserrat, sans-serif; }
+  .wrap { max-width:1160px; margin:0 auto; padding-left:24px; padding-right:24px; }
+  .eyebrow { margin:0; font-family:Montserrat, sans-serif; font-weight:700; font-size:14px; letter-spacing:.14em; text-transform:uppercase; color:var(--clay); }
+  h2 { margin:0; font-weight:800; font-size:clamp(30px, 4vw, 40px); line-height:1.15; color:var(--navy); }
+  .btn { display:inline-block; text-decoration:none; padding:16px 30px; border-radius:999px; font-family:Montserrat, sans-serif; font-weight:700; font-size:17px; border:0; cursor:pointer; }
+  .btn-gold { background:var(--gold); color:var(--navy); } .btn-gold:hover { color:var(--navy); filter:brightness(1.05); }
+  .btn-navy { background:var(--navy); color:#fff; } .btn-navy:hover { color:#fff; filter:brightness(1.2); }
+  .btn-outline { color:#fff; border:2px solid #fff; padding:14px 28px; } .btn-outline:hover { color:#fff; background:rgba(255,255,255,.1); }
+  header.site { background:#fff; border-bottom:1px solid var(--line); }
+  header.site .wrap { padding-top:14px; padding-bottom:14px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; }
+  .brand { display:flex; align-items:center; gap:12px; text-decoration:none; }
+  .brand img { width:52px; height:52px; border-radius:50%; object-fit:cover; }
+  .brand span { font-family:Montserrat, sans-serif; font-weight:800; font-size:22px; letter-spacing:.04em; color:var(--navy); }
+  nav.top { display:flex; flex-wrap:wrap; align-items:center; gap:24px; font-size:16px; font-weight:600; }
+  nav.top a { text-decoration:none; }
+  nav.top .btn { padding:10px 20px; font-size:15px; }
+  .hero { background:var(--navy); color:#fff; }
+  .hero .wrap { padding-top:88px; padding-bottom:96px; display:flex; flex-wrap:wrap; align-items:center; gap:56px; }
+  .hero-text { flex:999 1 520px; min-width:0; display:flex; flex-direction:column; gap:24px; }
+  .hero h1 { margin:0; font-weight:800; font-size:clamp(38px, 6vw, 56px); line-height:1.08; letter-spacing:-.01em; }
+  .hero .tag { margin:0; font-size:23px; line-height:1.5; color:#DCE3EE; max-width:600px; }
+  .hero .eyebrow { color:#E8C25A; }
+  .hero-actions { display:flex; flex-wrap:wrap; gap:16px; margin-top:8px; }
+  .hero-logo { flex:1 1 300px; display:flex; justify-content:center; }
+  .hero-logo img { width:380px; max-width:100%; aspect-ratio:1; border-radius:50%; object-fit:cover; background:#fff; border:8px solid #fff; }
+  .welcome { background:#fff; border-bottom:1px solid var(--line); }
+  .welcome .wrap { max-width:860px; padding-top:88px; padding-bottom:88px; display:flex; flex-direction:column; gap:16px; text-align:center; }
+  .welcome p.body { margin:0; font-size:21px; color:#2E3A4B; }
+  .building .wrap { padding-top:96px; padding-bottom:96px; display:flex; flex-direction:column; gap:48px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:24px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:32px; display:flex; flex-direction:column; gap:12px; }
+  .card h3 { margin:0; font-weight:700; font-size:21px; color:var(--navy); }
+  .card p { margin:0; font-size:17px; color:var(--muted); }
+  .gather { background:var(--navy); color:#fff; }
+  .gather .wrap { padding-top:88px; padding-bottom:88px; display:flex; flex-wrap:wrap; align-items:center; gap:48px; }
+  .gather-text { flex:999 1 520px; min-width:0; display:flex; flex-direction:column; gap:16px; }
+  .gather h2 { color:#fff; } .gather .eyebrow { color:#E8C25A; }
+  .gather p.body { margin:0; font-size:20px; color:#DCE3EE; }
+  .connect .wrap { padding-top:96px; padding-bottom:96px; display:flex; flex-wrap:wrap; gap:56px; }
+  .connect-text { flex:1 1 360px; min-width:0; display:flex; flex-direction:column; gap:16px; }
+  .connect-text p:not(.eyebrow) { margin:0; font-size:20px; color:#2E3A4B; }
+  .connect-text p.small { font-size:17px; margin-top:8px; }
+  form.contact { flex:1 1 440px; min-width:0; background:#fff; border:1px solid var(--line); border-radius:16px; padding:32px; display:flex; flex-direction:column; gap:18px; }
+  form.contact label.field { display:flex; flex-direction:column; gap:6px; font-weight:600; font-size:16px; color:var(--navy); }
+  form.contact input[type=text], form.contact input[type=email], form.contact textarea { font:inherit; padding:14px 16px; border:1px solid #C9C1B4; border-radius:10px; font-size:17px; background:#fff; color:var(--ink); }
+  form.contact textarea { resize:vertical; }
+  form.contact label.check { display:flex; gap:10px; align-items:center; font-size:16px; color:#2E3A4B; }
+  form.contact label.check input { width:20px; height:20px; }
+  form.contact .btn { align-self:flex-start; }
+  .slogan { background:var(--clay); color:#fff; text-align:center; }
+  .slogan .wrap { padding-top:72px; padding-bottom:72px; }
+  .slogan p { margin:0; font-family:Montserrat, sans-serif; }
+  .slogan .big { font-weight:800; font-size:clamp(26px, 3.5vw, 34px); line-height:1.2; }
+  .slogan .small { font-weight:700; font-size:24px; color:#FBE3C8; margin-top:8px; }
+  footer.site { background:var(--navy); color:#DCE3EE; }
+  footer.site .wrap { padding-top:40px; padding-bottom:40px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:24px; }
+  footer.site .id { display:flex; align-items:center; gap:16px; }
+  footer.site img { width:64px; height:64px; border-radius:50%; object-fit:cover; background:#fff; }
+  footer.site p { margin:0; } footer.site .name { font-family:Montserrat, sans-serif; font-weight:700; font-size:17px; color:#fff; }
+  footer.site .copy { font-size:15px; }
+  footer.site nav { display:flex; flex-wrap:wrap; gap:24px; font-size:15px; font-weight:600; }
+  footer.site nav a { color:#fff; text-decoration:none; } footer.site nav a:hover { text-decoration:underline; }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="ssana-logo.jpg" alt="SSANA seal"><span>SSANA</span></a>
+    <nav class="top" aria-label="Main">
+      <a href="#welcome">Welcome</a>
+      <a href="#building">What we’re building</a>
+      <a href="#gather">Conference</a>
+      <a class="btn btn-gold" href="#connect">Get connected</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="top" class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <p class="eyebrow">Est. 2001</p>
+      <h1>South Sudanese Acholi of North America</h1>
+      <p class="tag">Connecting Acholi families. Preserving our heritage. Preparing the next generation to lead.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#connect">Get connected</a>
+        <a class="btn btn-outline" href="https://www.facebook.com/www.ssanainc.org">Follow us on Facebook</a>
+      </div>
+    </div>
+    <div class="hero-logo">
+      <img src="ssana-logo.jpg" alt="SSANA seal: a drum, pen, spear and open book within a laurel wreath, beneath seven gold stars">
+    </div>
+  </div>
+</section>
+
+<section id="welcome" class="welcome">
+  <div class="wrap">
+    <p class="eyebrow">Welcome</p>
+    <h2>There’s a place for you here</h2>
+    <p class="body">Welcome to the South Sudanese Acholi of North America (SSANA). We bring together South Sudanese Acholi families and communities across the United States and Canada. Whether you grew up speaking Acholi, are reconnecting with your heritage, or are looking for community near you, there’s a place for you here.</p>
+  </div>
+</section>
+
+<section id="building" class="building">
+  <div class="wrap">
+    <div style="display:flex; flex-direction:column; gap:12px">
+      <p class="eyebrow">Our priorities</p>
+      <h2>What we’re building together</h2>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#B4471F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.6"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15.5 14.2c3 .2 5.5 2.6 5.5 5.8"/></svg>
+        <h3>Stronger local communities</h3>
+        <p>We’re connecting families and local organizers so people can find one another and take part in community life closer to home.</p>
+      </div>
+      <div class="card">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#B4471F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V10"/><path d="M12 10c0-3.5 2.5-6 6.5-6 0 3.8-2.6 6-6.5 6z"/><path d="M12 14c0-3-2.2-5-5.5-5 0 3.2 2.2 5 5.5 5z"/></svg>
+        <h3>Opportunities for young people to lead</h3>
+        <p>We want young people to help shape our gatherings, learn from elders, and take on leadership roles in SSANA.</p>
+      </div>
+      <div class="card">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#B4471F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="6" ry="2"/><path d="M6 5c0 5 2 9 6 15 4-6 6-10 6-15"/><path d="M8 9l8 3M8 12l7 3"/></svg>
+        <h3>Acholi heritage we can pass on</h3>
+        <p>We’re creating space for families to share our language, stories, music, and traditions across generations.</p>
+      </div>
+      <div class="card">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#B4471F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><path d="M6 20V13"/><path d="M10 20V9"/><path d="M14 20V11"/><path d="M18 20V5"/></svg>
+        <h3>A stronger SSANA</h3>
+        <p>We’re improving how we communicate, organize gatherings, and develop programs that respond to what our communities need.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="gather" class="gather">
+  <div class="wrap">
+    <div class="gather-text">
+      <p class="eyebrow">SSANA conference</p>
+      <h2>Gather with us</h2>
+      <p class="body">The SSANA conference is a chance to reconnect with family and friends, welcome new faces, and celebrate Acholi culture together. Check back here for official conference announcements and details on how to participate.</p>
+    </div>
+    <a class="btn btn-gold" href="#connect">Get conference updates</a>
+  </div>
+</section>
+
+<section id="connect" class="connect">
+  <div class="wrap">
+    <div class="connect-text">
+      <p class="eyebrow">Contact SSANA</p>
+      <h2>Get connected</h2>
+      <p>Looking for an Acholi community near you? Want to volunteer, share a family story, or tell us about a local gathering? Contact SSANA and tell us your city and state or province so we can help you connect.</p>
+      <p class="small"><strong style="color:#13294B">Facebook:</strong> <a href="https://www.facebook.com/www.ssanainc.org">South Sudanese Acholi of North America</a></p>
+    </div>
+    <!-- Contact form: messages are emailed to SSANA through Web3Forms. Replace YOUR_ACCESS_KEY_HERE with the key Web3Forms emails you. -->
+    <form class="contact" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+      <input type="hidden" name="subject" value="New message from ssanainc.org">
+      <input type="hidden" name="from_name" value="SSANA website">
+      <input type="hidden" name="redirect" value="https://ssanainc.org/thanks.html">
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+      <label class="field">Name<input type="text" name="name" required autocomplete="name"></label>
+      <label class="field">Email<input type="email" name="email" required autocomplete="email"></label>
+      <label class="field">City and state or province<input type="text" name="location" placeholder="e.g. Memphis, TN"></label>
+      <label class="field">How can we help?<textarea name="message" rows="4" required placeholder="Find a community, volunteer, share a family story, or tell us about a local gathering"></textarea></label>
+      <label class="check"><input type="checkbox" name="updates" value="Yes">Send me conference announcements and community updates</label>
+      <button class="btn btn-navy" type="submit">Send</button>
+    </form>
+  </div>
+</section>
+
+<section class="slogan">
+  <div class="wrap">
+    <p class="big">A Stronger SSANA for a Stronger Community.</p>
+    <p class="small">We Rise Together.</p>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="id">
+      <img src="ssana-logo.jpg" alt="SSANA seal">
+      <div><p class="name">South Sudanese Acholi of North America</p><p class="copy">© 2026 SSANA · ssanainc.org</p></div>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#welcome">Welcome</a>
+      <a href="#gather">Conference</a>
+      <a href="#connect">Get connected</a>
+      <a href="https://www.facebook.com/www.ssanainc.org">Facebook</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
